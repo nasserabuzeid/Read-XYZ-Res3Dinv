@@ -42,6 +42,9 @@ README.md
 % chargeability values, the code must be modified to handle them. Support
 % for chargeability is planned for a future update.
 
+% The two codes are identical, the one with suffice "Englis" is the english
+% version of the code.
+
 
 % to execute: copy in your favorite directory and excute res3dinv_xyz_gui
 
